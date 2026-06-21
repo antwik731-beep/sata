@@ -1,0 +1,2 @@
+# sata
+to earn money
